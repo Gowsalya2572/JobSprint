@@ -1,0 +1,95 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  color-scheme: light;
+
+  /* Brand */
+  --js-primary: #4f46e5;
+  --js-primary-hover: #4338ca;
+  --js-primary-soft: #eef2ff;
+
+  /* Status */
+  --js-success: #059669;
+  --js-warning: #d97706;
+  --js-danger: #dc2626;
+  --js-info: #0284c7;
+
+  /* Light theme */
+  --js-background: #f8fafc;
+  --js-surface: #ffffff;
+  --js-surface-muted: #f1f5f9;
+  --js-border: #e2e8f0;
+  --js-text: #0f172a;
+  --js-text-muted: #64748b;
+
+  /* Layout */
+  --js-sidebar-width: 260px;
+  --js-header-height: 72px;
+  --js-radius-sm: 6px;
+  --js-radius-md: 10px;
+  --js-radius-lg: 16px;
+
+  /* Shadows */
+  --js-shadow-sm: 0 1px 2px rgb(15 23 42 / 5%);
+  --js-shadow-md: 0 4px 12px rgb(15 23 42 / 8%);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --js-primary: #818cf8;
+  --js-primary-hover: #6366f1;
+  --js-primary-soft: #1e1b4b;
+
+  --js-success: #34d399;
+  --js-warning: #fbbf24;
+  --js-danger: #f87171;
+  --js-info: #38bdf8;
+
+  --js-background: #020617;
+  --js-surface: #0f172a;
+  --js-surface-muted: #1e293b;
+  --js-border: #334155;
+  --js-text: #f8fafc;
+  --js-text-muted: #94a3b8;
+
+  --js-shadow-sm: 0 1px 2px rgb(0 0 0 / 20%);
+  --js-shadow-md: 0 4px 12px rgb(0 0 0 / 25%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--js-background);
+  color: var(--js-text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--js-primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #c7d2fe;
+  color: #312e81;
+}

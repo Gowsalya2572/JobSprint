@@ -1,0 +1,76 @@
+/* JobSprint reusable component styles */
+
+.js-page {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  padding: 1.5rem;
+}
+
+.js-surface {
+  background: var(--js-surface);
+  border: 1px solid var(--js-border);
+  border-radius: var(--js-radius-lg);
+  box-shadow: var(--js-shadow-sm);
+}
+
+.js-muted {
+  color: var(--js-text-muted);
+}
+
+.js-divider {
+  height: 1px;
+  width: 100%;
+  background: var(--js-border);
+}
+
+.js-transition {
+  transition: all 180ms ease;
+}
+
+.js-focus-ring:focus-visible {
+  outline: 2px solid var(--js-primary);
+  outline-offset: 3px;
+}
+
+.jobsprint-toast {
+  font-family: inherit;
+}
+
+/* Scrollbars */
+
+.js-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.js-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.js-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+/* Responsive page spacing */
+
+@media (max-width: 640px) {
+  .js-page {
+    padding: 1rem;
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
